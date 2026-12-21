@@ -52,7 +52,7 @@ with radarr.ApiClient(configuration) as api_client:
     return_url = 'return_url_example' # str |  (optional)
     username = 'username_example' # str |  (optional)
     password = 'password_example' # str |  (optional)
-    remember_me = 'remember_me_example' # str |  (optional)
+    remember_me = True # bool |  (optional)
 
     try:
         api_instance.create_login(return_url=return_url, username=username, password=password, remember_me=remember_me)
@@ -70,7 +70,7 @@ Name | Type | Description  | Notes
  **return_url** | **str**|  | [optional] 
  **username** | **str**|  | [optional] 
  **password** | **str**|  | [optional] 
- **remember_me** | **str**|  | [optional] 
+ **remember_me** | **bool**|  | [optional] 
 
 ### Return type
 
@@ -95,7 +95,7 @@ void (empty response body)
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_login_sso**
-> get_login_sso(return_url=return_url)
+> get_login_sso(return_url=return_url, remember_me=remember_me)
 
 ### Example
 
@@ -135,9 +135,10 @@ with radarr.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = radarr.AuthenticationApi(api_client)
     return_url = 'return_url_example' # str |  (optional)
+    remember_me = False # bool |  (optional) (default to False)
 
     try:
-        api_instance.get_login_sso(return_url=return_url)
+        api_instance.get_login_sso(return_url=return_url, remember_me=remember_me)
     except Exception as e:
         print("Exception when calling AuthenticationApi->get_login_sso: %s\n" % e)
 ```
@@ -150,6 +151,7 @@ with radarr.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **return_url** | **str**|  | [optional] 
+ **remember_me** | **bool**|  | [optional] [default to False]
 
 ### Return type
 
