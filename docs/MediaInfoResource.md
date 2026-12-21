@@ -21,6 +21,8 @@ Name | Type | Description | Notes
 **run_time** | **str** |  | [optional] 
 **scan_type** | **str** |  | [optional] 
 **subtitles** | **str** |  | [optional] 
+**audio_streams** | [**List[MediaInfoAudioStreamResource]**](MediaInfoAudioStreamResource.md) |  | [optional] 
+**subtitle_streams** | [**List[MediaInfoSubtitleStreamResource]**](MediaInfoSubtitleStreamResource.md) |  | [optional] 
 
 ## Example
 
