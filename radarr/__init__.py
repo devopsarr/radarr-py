@@ -98,6 +98,13 @@ __all__ = [
     "ApiKeyError",
     "ApiAttributeError",
     "ApiException",
+    "BadRequestException",
+    "NotFoundException",
+    "UnauthorizedException",
+    "ForbiddenException",
+    "ServiceException",
+    "ConflictException",
+    "UnprocessableEntityException",
     "AddMovieMethod",
     "AddMovieOptions",
     "AlternativeTitle",
@@ -343,6 +350,13 @@ from radarr.exceptions import ApiValueError as ApiValueError
 from radarr.exceptions import ApiKeyError as ApiKeyError
 from radarr.exceptions import ApiAttributeError as ApiAttributeError
 from radarr.exceptions import ApiException as ApiException
+from radarr.exceptions import BadRequestException as BadRequestException
+from radarr.exceptions import NotFoundException as NotFoundException
+from radarr.exceptions import UnauthorizedException as UnauthorizedException
+from radarr.exceptions import ForbiddenException as ForbiddenException
+from radarr.exceptions import ServiceException as ServiceException
+from radarr.exceptions import ConflictException as ConflictException
+from radarr.exceptions import UnprocessableEntityException as UnprocessableEntityException
 
 # import models into sdk package
 from radarr.models.add_movie_method import AddMovieMethod as AddMovieMethod
